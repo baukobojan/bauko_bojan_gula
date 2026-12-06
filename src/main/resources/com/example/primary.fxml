@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+File: primary.fxml
+Author: Bauko Bojan
+Copyright: 2026, Bauko Bojan
+Group: Szoft II-E
+Date: 2026-12-06
+Github: https://github.com/baukobojan/bauko_bojan_negyzet_alapu_gula
+Licenc: MIT
+-->
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox prefHeight="313.0" prefWidth="576.0" spacing="10.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.PrimaryController">
+   <padding>
+      <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+   </padding>
+   <children>
+      <Label text="Négyzet alapú gúla térfogatának számítása" />
+      <Label text="Alap oldalhossza:" />
+      <TextField fx:id="oldalMezo" />
+      <Label text="Magasság:" />
+      <TextField fx:id="magassagMezo" />
+      <Button onAction="#onClickSzamitas" text="Számítás" />
+      <Label fx:id="eredmenyCimke" text="Térfogat: -" />
+   </children>
+</VBox>
