@@ -4,19 +4,19 @@
 * Copyright: 2026, Bauko Bojan
 * Group: Szoft II-E
 * Date: 2026-12-06
-* Github: https://github.com/baukobojan/bauko_bojan_negyzet_alapu_gula
+* Github: https://github.com/baukobojan/bauko_bojan_gula
 * Licenc: MIT
 */
 
 package com.example;
+
+import java.io.IOException;
 
 import javafx.application.Application;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
 import javafx.stage.Stage;
-
-import java.io.IOException;
 
 public class App extends Application {
 

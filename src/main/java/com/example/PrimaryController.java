@@ -4,7 +4,7 @@
 * Copyright: 2026, Bauko Bojan
 * Group: Szoft II-E
 * Date: 2026-12-06
-* Github: https://github.com/baukobojan/bauko_bojan_negyzet_alapu_gula
+* Github: https://github.com/baukobojan/bauko_bojan_negyzet_gula
 * Licenc: MIT
 */
 
